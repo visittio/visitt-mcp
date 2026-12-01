@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "visitt": {
+      "type": "http",
+      "url": "https://mcp.visitt.io/mcp"
+    }
+  }
+}

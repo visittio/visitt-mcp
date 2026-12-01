@@ -1,0 +1,30 @@
+{
+  "name": "visitt",
+  "displayName": "Visitt",
+  "version": "1.0.0",
+  "description": "Connect Cursor to Visitt commercial real estate operations to search and analyze properties, buildings, tenants, contacts, inspections, documents, and work orders.",
+  "author": {
+    "name": "Visitt",
+    "email": "support@visitt.io",
+    "url": "https://www.visitt.io"
+  },
+  "homepage": "https://www.visitt.io",
+  "repository": "https://github.com/visittio/visitt-mcp",
+  "license": "MIT",
+  "keywords": [
+    "visitt",
+    "mcp",
+    "property-management",
+    "commercial-real-estate",
+    "work-orders",
+    "inspections",
+    "building-operations"
+  ],
+  "logo": "assets/logo.svg",
+  "primaryColor": "#117654",
+  "mcpServers": {
+    "visitt": {
+      "url": "https://mcp.visitt.io/mcp"
+    }
+  }
+}

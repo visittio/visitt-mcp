@@ -1,0 +1,46 @@
+{
+  "name": "visitt",
+  "version": "1.0.0",
+  "description": "Connect ChatGPT and Codex to Visitt commercial real estate operations to search and analyze properties, buildings, tenants, contacts, inspections, documents, and work orders.",
+  "author": {
+    "name": "Visitt",
+    "email": "support@visitt.io",
+    "url": "https://www.visitt.io"
+  },
+  "homepage": "https://www.visitt.io",
+  "repository": "https://github.com/visittio/visitt-mcp",
+  "license": "MIT",
+  "keywords": [
+    "visitt",
+    "mcp",
+    "property-management",
+    "commercial-real-estate",
+    "work-orders",
+    "inspections",
+    "building-operations"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Visitt",
+    "shortDescription": "Commercial real estate operations: properties, work orders, inspections, tenants, and documents.",
+    "longDescription": "Connect ChatGPT and Codex to your Visitt account over OAuth to inspect properties, buildings, floors, suites, tenants, contacts, documents, inspection schedules, inspection occurrences, and work orders, or create and update work orders within your Visitt role permissions.",
+    "developerName": "Visitt",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.visitt.io",
+    "privacyPolicyURL": "https://www.visitt.io/privacy-policy",
+    "termsOfServiceURL": "https://www.visitt.io/terms",
+    "defaultPrompt": [
+      "Summarize open high-priority work orders across my properties from the past 7 days.",
+      "Show overdue or missed inspection occurrences grouped by property.",
+      "List documents expiring in the next 30 days across my buildings.",
+      "Create a new work order after confirming the building, category, and description with me."
+    ],
+    "brandColor": "#117654",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/icon.png"
+  }
+}
