@@ -4,7 +4,7 @@
 
 Official [Visitt](https://www.visitt.io) Model Context Protocol (MCP) plugin for connecting AI assistants to your commercial real estate operations.
 
-Search, analyze, and act on properties, buildings, floors, suites, tenants, contacts, inspections, documents, and work orders directly from **Cursor**, **Grok**, **Claude**, **ChatGPT & Codex**, **GitHub Copilot**, and **Microsoft Copilot** — scoped strictly to your signed-in Visitt user permissions.
+Search, analyze, and act on properties, buildings, floors, suites, tenants, contacts, inspections, documents, and work orders directly from **Claude**, **ChatGPT**, **Microsoft 365 Copilot**, and **Grok**, as well as coding assistants like **Cursor**, **Claude Code**, **Codex**, and **GitHub Copilot** — scoped strictly to your signed-in Visitt user permissions.
 
 - **Remote MCP Server URL:** `https://mcp.visitt.io/mcp`
 - **Authentication:** OAuth 2.0 with PKCE (`mcp:read`, `mcp:write`)
@@ -12,6 +12,26 @@ Search, analyze, and act on properties, buildings, floors, suites, tenants, cont
 ---
 
 ## Quick Setup
+
+### Claude
+
+Open **Settings → Connectors** in [Claude.ai](https://claude.ai) or Claude Desktop, search for **Visitt** (or add custom MCP connector `https://mcp.visitt.io/mcp`), and sign in with your Visitt account. On Claude for Work / Enterprise, an organization Owner enables the connector once and team members sign in with their own Visitt accounts.
+
+### ChatGPT
+
+Open **Plugins** in ChatGPT, search for **Visitt** (or select **Add custom MCP server** and enter `https://mcp.visitt.io/mcp`), click **Connect**, and sign in with your Visitt account.
+
+### Microsoft 365 Copilot
+
+Microsoft 365 administrators can enable the Visitt connector in the Microsoft 365 / Teams Admin Center so licensed users can query Visitt operations from Microsoft 365 Copilot using their individual Visitt credentials. Contact [support@visitt.io](mailto:support@visitt.io) for tenant onboarding assistance.
+
+### Grok
+
+Connect `https://mcp.visitt.io/mcp` as an HTTP MCP connector in Grok and complete the Visitt OAuth sign-in prompt.
+
+---
+
+## Coding & Developer Clients
 
 ### Cursor
 
@@ -24,25 +44,16 @@ cursor://anysphere.cursor-deeplink/mcp/install?name=visitt&config=eyJ1cmwiOiJodH
 
 After installing, click **Connect** and sign in with your Visitt account.
 
-### Grok
-
-Install directly from this repository in Grok Build:
+### Grok Build CLI
 
 ```bash
 grok plugin install https://github.com/visittio/visitt-mcp --trust
 ```
 
-Or add `https://mcp.visitt.io/mcp` as an HTTP MCP server and complete the Visitt OAuth sign-in prompt.
+### Claude Code & Codex
 
-### Claude & Claude Code
-
-- **Claude.ai / Claude Desktop:** Open **Settings → Connectors**, search for **Visitt** (or add custom MCP connector `https://mcp.visitt.io/mcp`), and sign in with your Visitt account. On Claude for Work / Enterprise, an organization Owner enables the connector once and team members sign in with their own Visitt accounts.
 - **Claude Code:** Install from the Claude plugin directory or load this repository directly, then run `/mcp` to complete OAuth sign-in.
-
-### ChatGPT & Codex
-
-- **ChatGPT / Codex Directory:** Open **Plugins**, search for **Visitt**, click **Install**, and sign in with your Visitt account.
-- **Custom MCP connection:** Add `https://mcp.visitt.io/mcp` under **Plugins → Add custom MCP server** (OAuth Dynamic Client Registration is supported automatically).
+- **OpenAI Codex:** Install **Visitt** from the Plugins Directory or add `https://mcp.visitt.io/mcp`.
 
 ### GitHub Copilot & VS Code
 
@@ -59,10 +70,6 @@ Or add `https://mcp.visitt.io/mcp` as an HTTP MCP server and complete the Visitt
   }
 }
 ```
-
-### Microsoft 365 Copilot
-
-Microsoft 365 administrators can enable the Visitt connector in the Microsoft 365 / Teams Admin Center so licensed users can query Visitt operations from Microsoft 365 Copilot using their individual Visitt credentials. Contact [support@visitt.io](mailto:support@visitt.io) for tenant onboarding assistance.
 
 ---
 
