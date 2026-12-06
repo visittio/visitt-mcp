@@ -15,12 +15,12 @@ Search, analyze, and act on properties, buildings, floors, suites, tenants, cont
 
 ### Claude & Claude Code
 
-- **Claude.ai / Claude Desktop:** Open **Settings → Connectors**, search for **Visitt** (or add custom MCP connector `https://mcp.visitt.io/mcp`), and sign in with your Visitt account. On Claude for Work / Enterprise, an organization Owner enables the connector once and team members sign in with their own Visitt accounts.
-- **Claude Code:** Install from the Claude plugin directory or load this repository directly, then run `/mcp` to complete OAuth sign-in.
+- **Claude.ai / Claude Desktop:** Install directly from the [Claude Directory](https://claude.ai/directory/visitt) — or open **Settings → Connectors**, search for **Visitt** (or add custom MCP connector `https://mcp.visitt.io/mcp`), and sign in with your Visitt account. On Claude for Work / Enterprise, an organization Owner enables the connector once and team members sign in with their own Visitt accounts.
+- **Claude Code:** Install from the [Claude Directory](https://claude.ai/directory/visitt) or load this repository directly, then run `/mcp` to complete OAuth sign-in.
 
 ### ChatGPT & Codex
 
-- **ChatGPT / Codex Directory:** Open **Plugins**, search for **Visitt**, click **Install**, and sign in with your Visitt account.
+- **ChatGPT / Codex Directory:** Install directly from [Visitt on ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b10100d7f448191ac718ac46138a593) — or open **Plugins**, search for **Visitt**, click **Install**, and sign in with your Visitt account.
 - **Custom MCP connection:** Add `https://mcp.visitt.io/mcp` under **Plugins → Add custom MCP server** (OAuth Dynamic Client Registration is supported automatically).
 
 ### Microsoft 365 Copilot
