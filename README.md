@@ -25,11 +25,12 @@ Search, analyze, and act on properties, buildings, floors, suites, tenants, cont
 
 ### Microsoft 365 Copilot
 
-Microsoft 365 administrators can enable the Visitt connector in the Microsoft 365 / Teams Admin Center so licensed users can query Visitt operations from Microsoft 365 Copilot using their individual Visitt credentials. Contact [support@visitt.io](mailto:support@visitt.io) for tenant onboarding assistance.
+- **Microsoft 365 / Teams Connector:** TBD. Contact [support@visitt.io](mailto:support@visitt.io) for tenant onboarding assistance.
 
 ### Grok
 
-Install directly from this repository in Grok Build:
+- **Grok Marketplace:** TBD.
+- **Direct install:** Install from this repository in Grok Build:
 
 ```bash
 grok plugin install https://github.com/visittio/visitt-mcp --trust
@@ -39,8 +40,9 @@ Or add `https://mcp.visitt.io/mcp` as an HTTP MCP server and complete the Visitt
 
 ### Cursor
 
+- **Cursor Marketplace:** TBD.
 - **One-click install:** [Install Visitt MCP in Cursor](https://cursor.com/en/install-mcp?name=visitt&config=eyJ1cmwiOiJodHRwczovL21jcC52aXNpdHQuaW8vbWNwIn0%3D)
-- **Cursor Marketplace:** Search for **Visitt** in **Cursor Settings → Plugins**, or paste the deeplink directly:
+- **Deeplink:**
 
 ```text
 cursor://anysphere.cursor-deeplink/mcp/install?name=visitt&config=eyJ1cmwiOiJodHRwczovL21jcC52aXNpdHQuaW8vbWNwIn0%3D
